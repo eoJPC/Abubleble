@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background-image: url(https://wallpapers.com/images/featured-full/pinkie-pie-pictures-389tqjxmio23bfkd.jpg);
+    background-image: url(https://i.pinimg.com/736x/8d/f3/f0/8df3f0da6e6b95b6d5979971a02d7be1.jpg);
     background-size: cover;
     background-position: center;
     background-attachment: scroll;
@@ -399,4 +399,5 @@ footer p {
     .heart {
         font-size: 2rem;
     }
+
 }
